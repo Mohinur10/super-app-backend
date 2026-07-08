@@ -1,0 +1,148 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "price": 8000,
+      "discount_price": 8000,
+      "title": "Корм Джек для мелких попугаев",
+      "main_image": "https://imageproxy.wolt.com/assets/673dd30dfb6ca60cbd8e29ea?w=1200",
+      "market": {
+        "id": "m1",
+        "title": "ZooPlaneta",
+        "img": "https://imageproxy.wolt.com/mes-image/c9754d68-534b-4427-80dd-beef912ced0e/974b7b88-459d-448c-b143-2eed420b6409-frontpage.jpg"
+      }
+    },
+    {
+      "id": "2",
+      "price": 44000,
+      "discount_price": 44000,
+      "title": "Манты с тыквой",
+      "main_image": "https://imageproxy.wolt.com/assets/66f15214fea5e3547f0ee837?w=1200",
+      "market": {
+        "id": "m2",
+        "title": "Kids plate",
+        "img": "https://imageproxy.wolt.com/mes-image/dda01365-5f24-4948-81f5-5dd3fa296f0a/1fcfd76d-c149-481e-beb5-96f11fd0528f-frontpage.jpg"
+      }
+    },
+    {
+      "id": "3",
+      "price": 53000,
+      "discount_price": 53000,
+      "title": "Qalbingni uyg'ot",
+      "main_image": "https://imageproxy.wolt.com/assets/69299a28fa4732ccf7809df6?w=1200",
+      "market": {
+        "id": "m3",
+        "title": "Ildiz Kitoblari",
+        "img": "https://imageproxy.wolt.com/assets/692963b7d40d54332971fea5-frontpage.jpg"
+      }
+    },
+    {
+      "id": "4",
+      "price": 47990,
+      "discount_price": 47990,
+      "title": "Тунец Balton",
+      "main_image": "https://cdn.uzumtezkor.uz/images/26a5a8a256b0f327119089bcf69f729589894efa2092b9e9ad63ba18a6253029_800x800_fit.png",
+      "market": {
+        "id": "m4",
+        "title": "Korzinka Go",
+        "img": "https://cdn.uzumtezkor.uz/images/69e46e873f912f6d88e90dc1a6f8f9b035ef95648f9add51d7feb84ed5b27796_750x350_fit.jpeg"
+      }
+    },
+    {
+      "id": "5",
+      "price": 18000,
+      "discount_price": 14400,
+      "title": "Okf sparkling yuzi 350 мл",
+      "main_image": "https://imageproxy.wolt.com/assets/6874cc02b83d2657955be877?w=1200",
+      "market": {
+        "id": "m5",
+        "title": "Bim Market",
+        "img": "https://imageproxy.wolt.com/mes-image/917ac090-b9c7-46ec-b652-501d9d119e2d/9131f550-1c62-4d89-ad4f-c8ae1bbc836b-frontpage.jpg"
+      }
+    },
+    {
+      "id": "6",
+      "price": 76600,
+      "discount_price": 76600,
+      "title": "Подставка для салфеток WL-996159",
+      "main_image": "https://cdn.uzumtezkor.uz/images/e64a48568b606dd334d65f154da12daa8fa4e51225171041d8a704f1670facaa_800x800_fit.jpg",
+      "market": {
+        "id": "m6",
+        "title": "Sabono Uz",
+        "img": "https://cdn.uzumtezkor.uz/images/7a3f7f9281ef767cbd8687294efabc3f77875dccb13fec4f0c772225c630889d_750x350_fit.jpeg"
+      }
+    },
+    {
+      "id": "7",
+      "price": 1097600,
+      "discount_price": 987840,
+      "title": "Машинка для стрижки VGR V260",
+      "main_image": "https://s3.fortifai.uz/shop/moderation/partner-1294/1780721755-photo_2026-06-06_09-56-06.jpg",
+      "market": {
+        "id": "m7",
+        "title": "Alif Shop",
+        "img": "https://play-lh.googleusercontent.com/irC0h9UzUwsN76py1TPiF6mON8pvpWamXPNFBpccDXD-VYEb7SRrKaKh0RECoTlB_iM1=w480-h960-rw"
+      }
+    },
+    {
+      "id": "8",
+      "price": 346000,
+      "discount_price": 346000,
+      "title": "WELEDA МАСЛО ДЛЯ ГРУДИ",
+      "main_image": "https://cdn.bloombeauty.uz/products/40471726638496.webp",
+      "market": {
+        "id": "m8",
+        "title": "Bloom",
+        "img": "https://play-lh.googleusercontent.com/Ls8Zf8Ltve-nZi7VEq63jwHDFCK9azjdJdzoWoLlmKAuZlvy8nWp5wIx3djLZdKqKff2KubCQeU4UGuXiuo8=w480-h960"
+      }
+    },
+    {
+      "id": "9",
+      "price": 139990,
+      "discount_price": 139990,
+      "title": "Spring sovitilgan mol goʻshti",
+      "main_image": "https://avatars.mds.yandex.net/get-grocery-goods/6247604/922b46cc-4eed-4293-914b-95c2e25c1944/500x500",
+      "market": {
+        "id": "m9",
+        "title": "Lavka",
+        "img": "https://eda.yandex/images/3534679/54d92ea93f5e25f46f3601fe77d207f7-500x500.png"
+      }
+    },
+    {
+      "id": "10",
+      "price": 299000,
+      "discount_price": 299000,
+      "title": "Торт Шоколадно-малиновый",
+      "main_image": "https://wolt-menu-images-cdn.wolt.com/menu-images/679cb4fc34664e5821e2d6d8/6d5bfa34-bc72-11f0-85bc-72b97ed3b09c_be5169d9_0a41_4bea_9d73_8bb20a432128.jpg",
+      "market": {
+        "id": "m10",
+        "title": "Safia Bakery",
+        "img": "https://imageproxy.wolt.com/mes-image/85e979f2-88a6-4ad0-b96c-7aecc88cb945/b830bf69-0bf3-41ca-9192-6a6f7adc0963-frontpage.jpg"
+      }
+    },
+    {
+      "id": "11",
+      "price": 130000,
+      "discount_price": 130000,
+      "title": "Mango natural 1000",
+      "main_image": "https://imageproxy.wolt.com/assets/685bd1e6f43200b6b5202693?w=1200",
+      "market": {
+        "id": "m11",
+        "title": "Nuts",
+        "img": "https://imageproxy.wolt.com/mes-image/654d6078-90da-463d-8fed-778be90261aa/bae68ca7-f1b0-4b7d-a109-907b7a962036-frontpage.jpg"
+      }
+    },
+    {
+      "id": "12",
+      "price": 79900,
+      "discount_price": 79900,
+      "title": "Краска для волос L'Oreal",
+      "main_image": "https://cdn.uzumtezkor.uz/images/5ee05ad6b3d93375b6559b5b40e84b4d1cedd5c746d2b91277c155afa2677027_800x800_fit.jpg",
+      "market": {
+        "id": "m12",
+        "title": "EvoEva",
+        "img": "https://cdn.uzumtezkor.uz/images/e664f7c26399c3f7546e6c204584e4d86e52b99895361090404c7fce926187c0_750x350_fit.png"
+      }
+    }
+  ]
+}
